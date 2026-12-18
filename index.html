@@ -301,9 +301,9 @@ dialog button{font:inherit;padding:4px 12px;cursor:pointer}
     <div class="case-head"><div class="t"><h3>Mesa de trabajo de mecánicos</h3><p>Banco soldado de 3,00 × 1,00 × 1,27 m y 293 kg, anclado al piso de un contenedor ISO</p></div></div>
     <div class="case-body">
       <div class="narr">
-        <div><h4>Planteo</h4><p>Un banco con morsa y yunque donde se golpea y se hace palanca. No hay una carga reglamentaria para bancos de trabajo.</p></div>
-        <div><h4>Desarrollo</h4><p>Cargas de uso adoptadas con criterio conservador y explicitadas: 2,0 kN/m² en tablero, golpe de 2,0 kN sobre morsa y yunque con factor dinámico 2, palanca horizontal de 1,0 kN. Todas actuando a la vez en un único caso envolvente. Torsión de los ángulos del cajón incluida por von Mises.</p></div>
-        <div><h4>Resultados</h4><p>Verifica con coeficiente de seguridad 2,3 en el punto más exigido y 4,1 en la estructura principal de caños. El tablero cumple L/300.</p></div>
+        <div><h4>Planteo</h4><p>Banco de trabajo con morsa y yunque, sometido a impactos y a esfuerzos de palanca durante su uso. El reglamento no establece cargas de uso para bancos de trabajo, por lo que fue necesario definirlas.</p></div>
+        <div><h4>Desarrollo</h4><p>Adopté cargas de uso con criterio conservador y las explicité en el informe: 2,0 kN/m² sobre el tablero, impacto de 2,0 kN sobre morsa y yunque con factor dinámico 2 y esfuerzo horizontal de palanca de 1,0 kN. Las combiné en un único estado envolvente con todas las acciones simultáneas, e incluí la torsión de los ángulos del cajón mediante la tensión equivalente de von Mises.</p></div>
+        <div><h4>Resultados</h4><p>La estructura verifica con un coeficiente de seguridad respecto de la fluencia (tensión de von Mises frente a Fy) de 2,3 en el punto más solicitado y de 4,1 en la estructura principal de caños. La deformación del tablero cumple el límite L/300.</p></div>
       </div>
       <div class="chk">
         <table><thead><tr><th>Verificación</th><th>MPa / adm.</th></tr></thead><tbody>
@@ -311,7 +311,7 @@ dialog button{font:inherit;padding:4px 12px;cursor:pointer}
           <tr><td>Estructura principal de caños</td><td class="v">54,5 / 147,3</td></tr><tr class="b"><td colspan="2"><div class="bar"><i style="width:37%"></i></div></td></tr>
           <tr><td>Chapas de tablero y estante</td><td class="v">40 / 147,3</td></tr><tr class="b"><td colspan="2"><div class="bar"><i style="width:27%"></i></div></td></tr>
         </tbody></table>
-        <p class="note">Pandeo de las 12 barras comprimidas: interacción máxima 0,36. Reacción vertical total de 19.618 N, igual a la suma de cargas aplicadas y peso propio.</p>
+        <p class="note">Pandeo de las 12 barras comprimidas: interacción máxima 0,36. Reacción vertical total de 19.618 N, igual a la suma de cargas aplicadas y peso propio. Tensión admisible: Fy / 1,5 = 147,3 MPa.</p>
         <span class="ver">VERIFICA</span>
       </div>
     </div>
