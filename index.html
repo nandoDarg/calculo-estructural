@@ -325,13 +325,13 @@ dialog button{font:inherit;padding:4px 12px;cursor:pointer}
 </div></section>
 
 <div class="method" id="metodo"><div class="wrap">
-  <div class="sec-h"><p class="label" style="color:var(--band-muted)">Método</p><h2>Cómo trabajo cada verificación</h2>
-  <p>Cada resultado se controla contra el equilibrio y contra un cálculo a mano.</p></div>
+  <div class="sec-h"><p class="label" style="color:var(--band-muted)">Método</p><h2>Procedimiento de cálculo y verificación</h2>
+  <p>Controlo cada resultado contra el equilibrio global y contra un cálculo analítico independiente.</p></div>
   <ol class="steps">
-    <li><h3>Relevamiento y modelo</h3><p>Geometría, perfiles y uniones reales del equipo, modelados en SolidWorks. Las cargas se definen por reglamento o, donde no lo hay, con criterio conservador explicitado.</p></li>
-    <li><h3>Global con vigas</h3><p>Modelo liviano de vigas y cáscaras para reacciones y tensiones. En vigas se usa axial + flexión en la fibra extrema, no el gráfico de von Mises.</p></li>
-    <li><h3>Local con sólidos</h3><p>Las reacciones del modelo global entran como carga en modelos sólidos de detalle: uniones, rieles, bisagras, orejas. Los picos de nodos singulares se identifican y se descartan con criterio.</p></li>
-    <li><h3>Control y firma</h3><p>Suma de reacciones contra cargas más peso propio en cada estudio. Pandeo, soldaduras y bulones por norma. Informe con conclusiones, recomendaciones y condiciones de uso.</p></li>
+    <li><h3>Relevamiento y modelado</h3><p>Relevo la geometría, los perfiles y las uniones reales del equipo y los modelo en SolidWorks. Defino las cargas según reglamento o, cuando no existe una prescripción aplicable, con un criterio conservador explicitado en el informe.</p></li>
+    <li><h3>Modelo global de vigas y cáscaras</h3><p>Obtengo reacciones y esfuerzos con un modelo de vigas y cáscaras. En las barras verifico la tensión combinada de axial y flexión en la fibra extrema, en lugar de la tensión equivalente de von Mises que informa el programa.</p></li>
+    <li><h3>Modelos sólidos de detalle</h3><p>Aplico las reacciones del modelo global como cargas sobre modelos sólidos de uniones, rieles, bisagras y orejas. Identifico los picos de tensión asociados a singularidades del modelo y los descarto con criterio fundado.</p></li>
+    <li><h3>Control e informe</h3><p>En cada estudio comparo la suma de reacciones con las cargas aplicadas más el peso propio, y verifico pandeo, soldaduras y bulones según norma. Emito el informe con conclusiones, recomendaciones y condiciones de uso, firmado bajo matrícula profesional cuando el trabajo lo requiere.</p></li>
   </ol>
 </div></div>
 
